@@ -9,4 +9,4 @@ Volatile organic compounds (VOCs) are key ozone precursors. In large Brazilian c
 3. **Emission estimate:** fuel volumes × emission factors, giving emissions per municipality and source type.
 4. **Spatial allocation:** emissions assigned only to grid cells containing fuel stations, instead of uniform or population-based allocation.
 5. **Temporal variation:** emissions modulated with vehicle-kilometres travelled (VKT) to follow traffic activity.
-6. **Output:** gridded NetCDF files, ready to use as CMAQ input.
+6. **Output:** gridded NetCDF files.
